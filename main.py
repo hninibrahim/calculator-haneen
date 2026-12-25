@@ -16,9 +16,9 @@ class Calculator(BoxLayout):
             self.bg = Rectangle(pos=self.pos, size=self.size)
         self.bind(pos=self.update_bg, size=self.update_bg)
 
-        self.add_widget(Label(text='Haneen Ibrahim ♡', font_size=22, bold=True,
+        self.add_widget(Label(text='Haneen Ibrahim ♡', font_size=30, bold=True,
                               color=get_color_from_hex('#ff9ec6'), size_hint_y=0.08))
-        self.entry = TextInput(font_size=36, halign='right', readonly=True,
+        self.entry = TextInput(font_size=54, halign='right', readonly=True,
                                background_color=get_color_from_hex('#222222'),
                                foreground_color=(1,1,1,1), size_hint_y=0.14)
         self.add_widget(self.entry)
@@ -59,7 +59,7 @@ class Calculator(BoxLayout):
             bg, fg = "#4a4a4a", "#ff9ec6"
         else:
             bg, fg = "#3a3a3a", "#ffb3d1"
-        btn = Button(text=b, font_size=22, bold=True,
+        btn = Button(text=b, font_size=32, bold=True,
                      background_normal='', background_color=get_color_from_hex(bg),
                      color=get_color_from_hex('#ffffff') if fg == "white" else get_color_from_hex(fg))
         btn.bind(on_press=lambda x, t=b: self.press(t))
